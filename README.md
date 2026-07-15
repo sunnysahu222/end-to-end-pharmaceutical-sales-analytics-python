@@ -247,7 +247,7 @@ This project demonstrates how pharmaceutical sales data can be transformed into 
 
 **Sunny Kumar**
 
-- GitHub: https://github.com/sunnysahu222
-- LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
+- GitHub: https://github.com/sunnysahu222/end-to-end-pharmaceutical-sales-analytics-python
+- LinkedIn: https://www.linkedin.com/in/sunny-kumar-66aa793b7/
 
 ---
