@@ -1,1 +1,0 @@
-# end-to-end-pharmaceutical-sales-analytics-python
